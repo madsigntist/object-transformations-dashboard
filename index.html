@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Object Transformations Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="dashboard-header">
+        <h1 class="dashboard-header__title">Object Transformations Dashboard</h1>
+        <p class="dashboard-header__text">
+            Learn how to transform object data into UI-friendly formats.
+        </p>
+    </header>
+    
+    <main class="dashboard">
+        <section class="dashboard__controls" aria-labelledby="controls-title">
+            <h2 class="dashboard__section-title" id="controls-title">Controls</h2>
+
+            <button class="dashboard__button" id="show-original-btn" type="button">
+                Show Original Object
+            </button>
+
+            <button class="dashboard__button" id="show-entries-btn" type="button">
+                Show Entries Table
+            </button>
+
+            <button class="dashboard__button" id="show-instock-btn" type="button">
+                Show In-Stock Object
+            </button>
+
+            <button class="dashboard__button" id="show-lowstock-btn" type="button">
+                Show Low-Stock Object
+            </button>
+
+            <button class="dashboard__button dashboard__button--danger" id="freeze-btn" type="button">
+                Freeze Object
+            </button>
+
+            <button class="dashboard__button dashboard__button--accent" id="mutate-btn" type="button">
+                Try Mutation
+            </button>
+        </section>
+
+        <section class="dashboard__status" aria-labelledby="status-title">
+            <h2 class="dashboard__section-title" id="status-title">Status</h2>
+            <p class="dashboard__message" id="status-message">
+                Click a button to transform the object data.
+            </p>
+        </section>
+
+        <section class="dashboard__output" aria-labelledby="output-title">
+            <h2 class="dashboard__section-title" id="output-title">Output</h2>
+            <div class="dashboard__render-area" id="render-area"></div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
